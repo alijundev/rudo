@@ -1,0 +1,9 @@
+[package]
+name = "rudo"
+description = "Simple Todo App CLI with Rust Language"
+version = "0.1.0"
+edition = "2024"
+authors = ["Alijun <alijun.dev@gmail.com>"]
+
+[dependencies]
+
